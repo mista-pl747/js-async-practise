@@ -1,0 +1,120 @@
+#container{
+  display: flex;
+}
+
+#hinge{
+  width: 20px;
+  background-color: #d50625;
+  height: 470px;
+  margin-top: 45px;
+  border-radius: 5px;
+}
+
+#pokedexTwo{
+  width: 350px;
+  background-color: #fc2243;
+  height: 455px;
+  margin-top: 65px;
+  z-index: 3;
+  position: relative;
+}
+
+#hidden{
+  position: absolute;
+  background-color: #fc2243;
+  height: 30px;
+  width: 60%;
+  top: -26px;
+}
+
+#searchBar{
+  display: flex;
+  margin-top: 60px;
+  height: 50px;
+  margin-left:20px;
+  margin-right: 20px;
+}
+
+#searchName{
+  width: 90%;
+  background-color: rgb(248, 230, 233);
+  border: solid 1px gray ;
+  padding-left: 20px;
+  font-size: 1.8rem;
+}
+
+#searchBtn{
+  background-color: rgb(63, 63, 63);
+  border-right: solid 3px black; 
+  border-bottom: solid 3px black;
+  font-size: 1.2rem;
+  color: white;
+}
+
+#searchBtn:active{
+  outline: none;
+}
+
+#searchName{
+  outline: none;
+}
+
+#sectionTwo{
+  height: 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  column-gap: 5px;
+  row-gap: 5px;
+  margin: 20px 20px;
+}
+
+.squares{
+  background-color: rgb(151, 255, 255);
+  border-right: solid 2px gray; 
+  border-bottom: solid 2px gray;
+}
+
+#sectionThree{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+#twoSquares{
+  display: flex;
+}
+.two{
+  width: 44px;
+  height: 70px;
+  background-color: bisque;
+  margin-right: 5px;
+  border-right: solid 2px gray; 
+  border-bottom: solid 2px gray;
+}
+
+#bottomYellowBtn{
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background-color: #ffcf54;
+  margin-right: 20px;
+}
+
+#sectionFour{
+  display: flex;
+  justify-content: space-between;
+  height: 60px;
+  margin: 15px 15px;
+}
+
+.bottomTwo{
+  background-color: rgb(63, 63, 63);
+  height: 40px;
+  width: 135px;
+  border-radius: 3px;
+
+}
+

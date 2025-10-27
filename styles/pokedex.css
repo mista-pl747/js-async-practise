@@ -1,0 +1,261 @@
+* {
+  
+  font-family: monospace;
+}
+
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  background-color: #fce3a6;
+  padding-top: 20vh;
+}
+
+#pokedexOne{
+  background-color: #fc2243;
+  width: 350px;
+  height: 520px;
+  display: block;
+  margin: auto;
+  z-index: 3;
+}
+
+#top {
+  width: 75%;
+  display: block;
+  margin: auto;
+  height: 50%;
+  position: relative;
+  background: none;
+  border-radius: 0%;
+  z-index: 1;
+}
+
+#topSquare{
+  display: block;
+  width: 55%;
+  margin: auto;
+  background: #d50625;
+  z-index: 1;
+  height: 25%;
+  position: absolute;
+  left: -16.5%;
+}
+
+#buttonWhite{
+  background-color: white;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: block;
+  margin: auto;
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  z-index: 2;
+}
+
+#buttonBlue{
+  background-color: #71cdf4;
+  border-radius: 50%;
+  width: 85%;
+  height: 85%;
+  display: block;
+  margin: 0;
+  position: absolute;
+  top: 8%;
+  left: 8%;
+  z-index: 3;
+}
+
+#topSquareTwo{
+  display: block;
+  margin: auto;
+  background-color: #d50625;
+  z-index: 3;
+  height: 60%;
+  width: 162%;
+  position: absolute;
+  left: 80%;
+}
+
+#buttonRed{
+  background-color: #fc2243;
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  display: block;
+  position: absolute;
+  margin: auto;
+  top: 45%;
+  left: -18%;
+  z-index: 2;
+}
+
+#buttonGreen{
+  background-color: #58bb69;
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  display: block;
+  position:absolute;
+  margin: auto;
+  top: 45%;
+  left: -8%;
+  z-index: 2;
+}
+
+#buttonYellow{
+  background-color: #ffcf54;
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  display: block;
+  position:absolute;
+  margin: auto;
+  top: 45%;
+  left: 2%;
+  z-index: 2;
+}
+
+#screen{
+  position: absolute;
+  background-color: #e6e6e6;
+  display: block;
+  margin: auto;
+  border-radius: 5%;
+  height: 75%;
+  width:100%;
+  bottom: -10%;
+}
+
+#screenTwo{
+  position: absolute;
+  background-color: #e5f6fc;
+  display: block;
+  margin: auto;
+  border-radius: 1.5cqi;
+  height: 75%;
+  width:80%;
+  bottom: 16%;
+  left: 10%;
+}
+
+#screenTwo img{
+  position: absolute;
+  height: 120px;
+  width: 120px;
+  top: 10%;
+  left: 20%;
+}
+
+#buttonRedScreen{
+  position: absolute;
+  background-color: #d50625;
+  display: block;
+  margin: auto;
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  bottom: 2.5%;
+  left: 15%;
+  z-index: 2;
+}
+
+#barOne, #barTwo{
+  background-color: lightgray;
+  position: absolute;
+  display: block;
+  margin: auto;
+  border-radius: 5px;
+  width: 50px;
+  height: 4px;
+}
+
+#barOne{
+  bottom: 10%;
+  right: 10%;
+}
+
+#barTwo{
+  bottom: 3%;
+  right: 10%;
+}
+
+#bottom{
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+
+#buttonBlueTwo{
+  background-color: rgb(47, 137, 255);
+  position: absolute;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+
+  left: 5%;
+  top: 15%;
+
+  box-shadow: 0 0 1px;
+}
+
+#buttonYellowTwo{
+  background-color: #ffcf54;
+  position: absolute;
+  border-radius: 3px;
+  width: 120px;
+  height: 50px;
+
+  left: 25%;
+  top: 30%;
+
+  box-shadow: 0 0 1px;
+}
+
+#select, #start{
+  position: absolute;
+  border-radius: 10px;
+  width: 52px;
+  height: 19px;
+  top: 18%;
+  box-shadow: 0 0 1px;
+}
+
+#select{
+  background-color: #58bb69;
+
+  left: 30%;
+}
+
+#start{
+  background-color: orange;
+
+  left: 48%;
+}
+
+#dpadHorizontal, #dpadVertical{
+  background-color: rgb(63, 63, 63);
+  position: absolute;
+
+  border-radius: 2px;
+}
+
+#dpadHorizontal{
+  width: 70px;
+  height: 20px;
+
+  top: 22%;
+  right: 7%;
+}
+
+#dpadVertical{
+  height: 70px;
+  width: 20px;
+
+  top: 17.5%;
+  right: 14%;
+}
